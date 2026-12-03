@@ -41,10 +41,9 @@ class ProviderCache implements Provider
     protected $lifetime;
 
     /**
-     * If true, include the real provider name into the cache key
-     * @var bool
+     * If true, include the real provider name into the cache key.
      */
-    protected $separateCache;
+    private bool $separateCache;
 
     final public function __construct(Provider $realProvider, CacheInterface $cache, ?int $lifetime = null, bool $separateCache = false)
     {
